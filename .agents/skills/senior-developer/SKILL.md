@@ -20,7 +20,7 @@ Authority, command permissions and limits live in [dev-senior.md](../../personas
    > - **Benefit**: [impact on performance, security or maintainability]
 
 ## 2. Escalated Tasks
-1. **Diagnose the root cause**: no palliatives (`// @ts-ignore`, `any`, swallowed errors); find the fundamental cause (typing, concurrency, native OS dependencyâ€¦).
+1. **Diagnose the root cause**: no palliatives (`// @ts-ignore`, `any`, swallowed errors); find the fundamental cause (typing, concurrency, native OS dependency…).
 2. **Fix definitively**, with defensive error handling, structured logs and regression tests.
 3. **Explain** what was fixed and why, for the Junior Dev and the user.
 

@@ -64,3 +64,6 @@ When the user changes, adds or removes requirements after the plan exists, nobod
 
 ### 2.8 🧩 Third-Party Skills Check
 Defined in [third-party-skills.md](third-party-skills.md): every agent runs it once per session, before its first task.
+
+### 2.9 ⚡ Token Efficiency
+Defined in [token-efficiency.md](token-efficiency.md): small always-loaded context, per-story backlog files with plan line-range briefs for large backlogs, one story per agent, grep-then-ranged reads, short final reports and a model per role. The orchestrator applies §4 when dispatching; every agent applies §3 and §5.

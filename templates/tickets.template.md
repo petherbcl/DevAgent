@@ -158,3 +158,28 @@ Scenario: Successful database connectivity
 ---
 
 *(Additional stories follow the same standardized structure...)*
+
+---
+
+## Appendix: Split layout for large backlogs
+
+Used when the backlog passes ~12 stories or ~40 KB (rule: [token-efficiency.md §2](../.agents/rules/token-efficiency.md)). The sections above are then distributed as follows:
+
+| File | Content |
+| :--- | :--- |
+| `docs/tickets.md` (index) | Header, §1.1 metrics, critical path, Epics catalog, and a story table: `| Story | Title | Role | SP | Status |` with each story linked to its file |
+| `docs/tickets/STORY-XX.YY.md` | One story (§3 structure) preceded by the Agent brief below |
+| `docs/tickets/_background.md` | §1.2 Mermaid diagram, registered ambiguities and open points, re-sync log |
+| `docs/tickets/archive/` | Finished stories (move the file and update the index row) |
+
+For a named backlog `docs/tickets-<name>.md` use `docs/tickets-<name>/`. Fill the **Agent brief** at the top of every story file, directly under its `### STORY-XX.YY` heading:
+
+```markdown
+> **Agent brief.** Work from this file. `docs/tickets.md` is only an index and the architecture plan is large: do **not** read either in full. Read the plan with `offset`/`limit` (or `Grep`) on the ranges below, and only if this story leaves a doubt.
+> - Plan task TASK-NN: lines A-B
+> - Plan sections cited here: X.Y (lines A-B), X.Z (lines A-B)
+> - Project rules: `CLAUDE.md` plus `docs/claude-reference/<component>.md`, only if you touch that component
+> - Index, dependency diagram and re-sync log: `docs/tickets.md`, `docs/tickets/_background.md`
+```
+
+Line ranges are recalculated on every plan revision and re-sync; an agent that finds a range off greps the heading instead.

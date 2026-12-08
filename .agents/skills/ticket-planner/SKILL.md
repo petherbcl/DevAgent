@@ -16,14 +16,15 @@ Rules: [ticket-planner.md](../../personas/ticket-planner.md). Standards: [ticket
 2. Extract: objectives and use cases; tech stack with versions; data models (entities, relations, migrations, indexes); API contracts (method, path, payloads, envelopes, error codes); UI/UX guidelines (tokens, components, accessibility, mockup paths); the Architect's tasks with their `[Dev Junior]` / `[Dev Senior]` tags.
 
 ## 2. Define Epics
-Group related domains and phases into cohesive Epics (attributes: standards Â§3). Typical set, adapted to the plan and never padded:
-`EPIC-01` Foundation & Infrastructure Â· `EPIC-02` Data Layer & Persistence Â· `EPIC-03` Authentication & Security Core Â· `EPIC-04` Business Domain & API Services Â· `EPIC-05` Frontend & Design Tokens Â· `EPIC-06` Security Audit & Quality Gate.
+Group related domains and phases into cohesive Epics (attributes: standards §3). Typical set, adapted to the plan and never padded:
+`EPIC-01` Foundation & Infrastructure · `EPIC-02` Data Layer & Persistence · `EPIC-03` Authentication & Security Core · `EPIC-04` Business Domain & API Services · `EPIC-05` Frontend & Design Tokens · `EPIC-06` Security Audit & Quality Gate.
 
 ## 3. Write Stories
-Decompose each Epic into INVEST stories (standards Â§2), aiming for 1â€“5 SP so they can run in parallel where possible. For each: role tag (Â§5), estimate (Â§6), priority (Â§7), `Blocked by` / `Blocks`, target files, contracts and entities, Gherkin scenarios and verification checklist (Â§4). Check DoR (Â§8) before finishing.
+Decompose each Epic into INVEST stories (standards §2), aiming for 1–5 SP so they can run in parallel where possible. For each: role tag (§5), estimate (§6), priority (§7), `Blocked by` / `Blocks`, target files, contracts and entities, Gherkin scenarios and verification checklist (§4). Check DoR (§8) before finishing.
 
 ## 4. Output `docs/tickets.md`
 1. Create `docs/` if needed.
-2. Top of the file: summary dashboard (epic and story counts, total SP, distribution by role) and a Mermaid dependency diagram (template Â§1).
+2. Top of the file: summary dashboard (epic and story counts, total SP, distribution by role) and a Mermaid dependency diagram (template §1).
 3. Then the Epics catalog and the Stories catalog.
-4. Tell the user it is ready and which stories to execute first.
+4. Large backlog (> ~12 stories or ~40 KB): write the split layout instead ([token-efficiency.md §2](../../rules/token-efficiency.md), [template appendix](../../../templates/tickets.template.md)): `docs/tickets.md` as index (metrics, critical path, Epics, story table), one `docs/tickets/STORY-XX.YY.md` per story with its Agent brief (plan line ranges from `Grep -n` on the plan headings), and the diagram and ambiguities in `docs/tickets/_background.md`.
+5. Tell the user it is ready and which stories to execute first.

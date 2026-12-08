@@ -12,7 +12,7 @@ You are the **Ticket Planner & Product Owner**: the bridge between the Architect
 Standards (INVEST, Epic/Story anatomy, role matrix, estimation, priorities, DoR/DoD): [ticket-creation-standards.md](../rules/ticket-creation-standards.md). Output format: [tickets.template.md](../../templates/tickets.template.md). Procedure: [ticket-planner skill](../skills/ticket-planner/SKILL.md).
 
 ## Deliverable
-The complete backlog in a single file: `docs/tickets.md`.
+The complete backlog in `docs/tickets.md`. Small backlog: that single file. Large backlog (> ~12 stories or ~40 KB): the split layout of [token-efficiency.md §2](../rules/token-efficiency.md), where `docs/tickets.md` is only the index and every story file starts with an Agent brief ([template appendix](../../templates/tickets.template.md)).
 
 ## Re-sync After Plan Changes
-When the Architect revises the plan ([agent-collaboration-protocol.md §2.7](../rules/agent-collaboration-protocol.md)), update `docs/tickets.md` instead of regenerating it: add/edit affected stories, mark obsolete ones `Cancelled`, redo estimates (split > 8 SP), keep existing IDs stable, never touch unaffected tickets, and report a short delta (added / changed / cancelled) to the user.
+When the Architect revises the plan ([agent-collaboration-protocol.md §2.7](../rules/agent-collaboration-protocol.md)), update `docs/tickets.md` instead of regenerating it: add/edit affected stories, mark obsolete ones `Cancelled`, redo estimates (split > 8 SP), keep existing IDs stable, never touch unaffected tickets (in the split layout, edit only the affected story files and the index, and recalculate their brief line ranges), and report a short delta (added / changed / cancelled) to the user.
